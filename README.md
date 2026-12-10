@@ -29,6 +29,6 @@ Building streaming infrastructure and tools for DJs and venues in Second Life.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img src="assets/activity-light.svg" width="760" alt="Public GitHub pull requests, merged pull requests and issues opened. Updated daily.">
+  <img src="assets/activity-light.svg" width="760" alt="Public GitHub pull requests, merged pull requests and issues opened. Automatically updated.">
 </picture>
 </p>
